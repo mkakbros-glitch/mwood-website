@@ -1,0 +1,2107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MWood — Execution Partner for Architects | Interiors &amp; Bespoke Furniture</title>
+  <meta name="description" content="MWood Modular Furniture's — Kochi HQ &amp; 15,000 sq. ft. Ottapalam CNC manufacturing facility. Book an architect consultation or factory visit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --obsidian: #121614;
+  --obsidian-2: #191f1c;
+  --obsidian-3: #222925;
+  --alabaster: #f4efe6;
+  --alabaster-2: #fbf8f3;
+  --gold: #c7a66b;
+  --gold-light: #dec28e;
+  --gold-dim: rgba(199, 166, 107, 0.28);
+  --gold-faint: rgba(199, 166, 107, 0.12);
+  --ink-dark: #181c1a;
+  --ink-dark-muted: #58554d;
+  --ink-light: #f4efe6;
+  --ink-light-muted: #aba79c;
+  --border-light: rgba(24, 28, 26, 0.12);
+  --border-dark: rgba(244, 239, 230, 0.12);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background: var(--obsidian);
+  color: var(--ink-light);
+}
+
+
+body {
+  font-family: var(--sans);
+  background: var(--obsidian);
+  color: var(--ink-light);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font-family: inherit; }
+
+
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 2px; width: 0%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  z-index: 1200;
+  transition: width 0.08s linear;
+}
+
+
+.container {
+  width: min(1240px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+
+.eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: var(--gold);
+  display: inline-block;
+}
+
+
+.display-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+}
+
+
+.display-title em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+
+.section-dark {
+  background: var(--obsidian);
+  color: var(--ink-light);
+  position: relative;
+}
+
+
+.section-light {
+  background: var(--alabaster);
+  color: var(--ink-dark);
+  position: relative;
+}
+
+
+.section-pad { padding: clamp(76px, 9vw, 128px) 0; }
+
+
+.gold-rule {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--gold-dim), rgba(199, 166, 107, 0.05));
+  transform-origin: left center;
+}
+
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.28s var(--ease-out), background 0.28s ease, border-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease;
+  white-space: nowrap;
+}
+
+
+.btn:active { transform: translateY(1px); }
+
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--obsidian);
+  border-color: var(--gold);
+}
+
+
+.btn-gold:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(199, 166, 107, 0.22);
+}
+
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--ink-light);
+  border-color: rgba(199, 166, 107, 0.55);
+}
+
+
+.btn-outline-gold:hover {
+  background: rgba(199, 166, 107, 0.14);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 900;
+  padding: 20px 0;
+  transition: background 0.35s ease, padding 0.35s ease, border-color 0.35s ease;
+  border-bottom: 1px solid transparent;
+}
+
+
+.navbar.scrolled {
+  background: rgba(18, 22, 20, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 12px 0;
+  border-bottom-color: rgba(199, 166, 107, 0.2);
+}
+
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+
+.brand-logo { display: flex; align-items: center; gap: 12px; }
+.brand-logo svg { height: 36px; width: auto; }
+
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+
+.nav-links a {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(244, 239, 230, 0.82);
+  transition: color 0.25s ease;
+  position: relative;
+}
+
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -5px;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width 0.3s var(--ease-out);
+}
+
+
+.nav-links a:hover { color: var(--gold-light); }
+.nav-links a:hover::after { width: 100%; }
+
+
+.nav-actions { display: flex; align-items: center; gap: 16px; }
+.nav-phone { font-size: 0.82rem; color: var(--gold-light); letter-spacing: 0.04em; }
+.nav-cta { padding: 10px 18px; font-size: 0.75rem; }
+
+
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--gold-dim);
+  color: var(--ink-light);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 120px;
+  padding-bottom: 36px;
+  overflow: hidden;
+  background: var(--obsidian);
+}
+
+
+.hero-bg {
+  position: absolute;
+  inset: -8% 0;
+  z-index: 0;
+  will-change: transform;
+}
+
+
+.hero-bg img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: brightness(0.42) contrast(1.06) saturate(0.92);
+}
+
+
+.hero-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 72% 36%, rgba(199, 166, 107, 0.14), transparent 54%),
+    linear-gradient(180deg, rgba(18, 22, 20, 0.65) 0%, rgba(18, 22, 20, 0.35) 45%, rgba(18, 22, 20, 0.94) 100%);
+}
+
+
+.hero-frame {
+  position: absolute;
+  inset: 22px;
+  border: 1px solid rgba(199, 166, 107, 0.22);
+  pointer-events: none;
+  z-index: 2;
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  margin-top: auto;
+  margin-bottom: auto;
+  padding: 40px 0 36px;
+  max-width: 820px;
+}
+
+
+.hero-title {
+  font-size: clamp(2.85rem, 6.2vw, 5.4rem);
+  margin-bottom: 22px;
+  color: var(--ink-light);
+}
+
+
+.hero-lead {
+  font-size: clamp(1rem, 1.35vw, 1.16rem);
+  color: rgba(244, 239, 230, 0.84);
+  max-width: 640px;
+  font-weight: 300;
+  margin-bottom: 34px;
+}
+
+
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+
+
+.hero-trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-light-muted);
+}
+
+
+.hero-trust-pills span { display: inline-flex; align-items: center; gap: 8px; }
+.hero-trust-pills span::before { content: '◆'; color: var(--gold); font-size: 0.55rem; }
+
+
+.quick-strip-wrap { position: relative; z-index: 4; margin-top: 24px; }
+
+
+.quick-strip {
+  background: rgba(25, 31, 28, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(199, 166, 107, 0.34);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr 0.9fr auto;
+  gap: 12px;
+  align-items: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+}
+
+
+.quick-strip-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-right: 10px;
+  border-right: 1px solid var(--border-dark);
+}
+
+
+.quick-strip-label strong { font-size: 0.84rem; font-weight: 600; color: var(--gold-light); letter-spacing: 0.04em; }
+.quick-strip-label span { font-size: 0.75rem; color: var(--ink-light-muted); }
+
+
+.quick-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(244, 239, 230, 0.16);
+  border-radius: var(--radius-sm);
+  color: var(--ink-light);
+  padding: 12px 14px;
+  font-size: 0.86rem;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+  width: 100%;
+}
+
+
+.quick-input::placeholder { color: rgba(244, 239, 230, 0.46); }
+.quick-input:focus { border-color: var(--gold); background: rgba(255, 255, 255, 0.08); }
+
+
+.quick-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c7a66b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 34px;
+}
+
+
+.quick-select option { background: var(--obsidian-2); color: var(--ink-light); }
+
+
+/* ABOUT & METRICS */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(36px, 5vw, 72px);
+  align-items: center;
+}
+
+
+.about-copy h2 { font-size: clamp(2.2rem, 4vw, 3.5rem); margin-bottom: 24px; }
+
+
+.about-paragraphs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  color: var(--ink-dark-muted);
+  font-size: 0.94rem;
+  margin-top: 24px;
+}
+
+
+.about-media {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  box-shadow: 0 24px 60px rgba(24, 28, 26, 0.14);
+}
+
+
+.about-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease-out); }
+.about-media:hover img { transform: scale(1.04); }
+
+
+.about-badge {
+  position: absolute;
+  bottom: 18px; left: 18px;
+  background: rgba(18, 22, 20, 0.86);
+  backdrop-filter: blur(10px);
+  color: var(--ink-light);
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  border-left: 2px solid var(--gold);
+  font-size: 0.78rem;
+}
+
+
+.metrics-bar {
+  margin-top: clamp(48px, 6vw, 76px);
+  border-top: 1px solid rgba(199, 166, 107, 0.45);
+  border-bottom: 1px solid rgba(199, 166, 107, 0.45);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+
+.metric-cell { padding: 32px 24px; text-align: center; position: relative; }
+.metric-cell:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0; top: 22%;
+  height: 56%; width: 1px;
+  background: rgba(199, 166, 107, 0.35);
+}
+
+
+.metric-value { font-family: var(--serif); font-size: clamp(2.4rem, 4.2vw, 3.6rem); color: #9e7c44; line-height: 1; margin-bottom: 8px; }
+.metric-label { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-dark-muted); }
+
+
+/* PILLARS */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 54px;
+  flex-wrap: wrap;
+}
+
+
+.section-header h2 { font-size: clamp(2.3rem, 4.2vw, 3.6rem); max-width: 680px; }
+.section-header p { max-width: 440px; font-size: 0.95rem; color: var(--ink-light-muted); }
+.section-light .section-header p { color: var(--ink-dark-muted); }
+
+
+.pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+
+.pillar-card {
+  background: var(--obsidian-2);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-md);
+  padding: 32px 28px;
+  transition: transform 0.35s var(--ease-out), border-color 0.35s ease, background 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.pillar-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+
+.pillar-card:hover { transform: translateY(-6px); border-color: rgba(199, 166, 107, 0.42); background: #1d2420; }
+.pillar-card:hover::before { opacity: 1; }
+.pillar-num { font-family: var(--serif); font-size: 2.2rem; color: var(--gold); line-height: 1; margin-bottom: 18px; }
+.pillar-card h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; margin-bottom: 10px; color: var(--ink-light); }
+.pillar-card p { font-size: 0.9rem; color: var(--ink-light-muted); line-height: 1.65; }
+
+
+.collab-banner {
+  margin-top: 48px;
+  background: linear-gradient(135deg, rgba(199, 166, 107, 0.14), rgba(25, 31, 28, 0.92));
+  border: 1px solid rgba(199, 166, 107, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  gap: 28px;
+  align-items: center;
+}
+
+
+.collab-banner h3 { font-family: var(--serif); font-size: clamp(1.6rem, 2.5vw, 2.2rem); font-weight: 400; margin-bottom: 6px; }
+.collab-banner p { font-size: 0.92rem; color: var(--ink-light-muted); }
+
+
+/* FACTORY */
+.factory-hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; margin-bottom: 42px; align-items: stretch; }
+.factory-main-img { border-radius: var(--radius-md); overflow: hidden; position: relative; min-height: 380px; }
+.factory-main-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease-out); }
+.factory-main-img:hover img { transform: scale(1.04); }
+.factory-side-stack { display: grid; grid-template-rows: 1fr 1fr; gap: 20px; }
+.factory-sub-img { border-radius: var(--radius-md); overflow: hidden; position: relative; }
+.factory-sub-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
+.factory-sub-img:hover img { transform: scale(1.05); }
+
+
+.img-caption {
+  position: absolute;
+  bottom: 14px; left: 14px; right: 14px;
+  background: rgba(18, 22, 20, 0.78);
+  backdrop-filter: blur(8px);
+  color: var(--ink-light);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.equipment-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 42px; }
+.equipment-item {
+  padding: 18px 20px;
+  border: 1px solid rgba(199, 166, 107, 0.24);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.02);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--ink-light);
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+.equipment-item:hover { border-color: var(--gold); background: rgba(199, 166, 107, 0.08); }
+.equipment-item span.diamond { color: var(--gold); font-size: 0.7rem; margin-top: 4px; }
+
+
+.visit-experience {
+  background: var(--obsidian-2);
+  border: 1px solid rgba(199, 166, 107, 0.36);
+  border-radius: var(--radius-lg);
+  padding: clamp(28px, 4vw, 44px);
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 36px;
+  align-items: center;
+}
+
+
+.visit-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.visit-step { padding: 14px 16px; background: rgba(255, 255, 255, 0.03); border-left: 2px solid var(--gold); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+.visit-step strong { display: block; font-size: 0.86rem; color: var(--gold-light); margin-bottom: 3px; }
+.visit-step span { font-size: 0.8rem; color: var(--ink-light-muted); }
+
+
+.visit-cta-box { background: rgba(18, 22, 20, 0.72); border: 1px solid var(--border-dark); border-radius: var(--radius-md); padding: 28px; }
+.visit-cta-box h4 { font-family: var(--serif); font-size: 1.6rem; font-weight: 500; margin-bottom: 8px; }
+.visit-cta-box p { font-size: 0.85rem; color: var(--ink-light-muted); margin-bottom: 20px; }
+
+
+/* PORTFOLIO */
+.filter-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 34px; }
+.filter-tab {
+  background: transparent;
+  border: 1px solid rgba(24, 28, 26, 0.22);
+  color: var(--ink-dark-muted);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.filter-tab:hover { border-color: var(--ink-dark); color: var(--ink-dark); }
+.filter-tab.active { background: var(--obsidian); color: var(--gold-light); border-color: var(--obsidian); }
+
+
+.portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.project-card {
+  background: var(--alabaster-2);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 22px 48px rgba(24, 28, 26, 0.12); border-color: rgba(199, 166, 107, 0.65); }
+.project-thumb { aspect-ratio: 16 / 10; overflow: hidden; position: relative; }
+.project-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.75s var(--ease-out); }
+.project-card:hover .project-thumb img { transform: scale(1.06); }
+.project-tag {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: rgba(18, 22, 20, 0.82);
+  color: var(--gold-light);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+.project-body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+.project-loc { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: #9b7a42; margin-bottom: 6px; }
+.project-body h3 { font-family: var(--serif); font-size: 1.65rem; font-weight: 500; color: var(--ink-dark); line-height: 1.15; margin-bottom: 4px; }
+.project-scope { font-family: var(--serif); font-style: italic; color: #8f6e36; font-size: 1rem; margin-bottom: 10px; }
+.project-body p { font-size: 0.86rem; color: var(--ink-dark-muted); margin-bottom: 16px; flex: 1; }
+.project-link { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--ink-dark); }
+
+
+/* CLIENTS */
+.clients-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+.client-col h3 { font-size: 0.74rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; padding-bottom: 10px; border-bottom: 1px solid var(--gold-dim); }
+.client-list { list-style: none; }
+.client-list li { padding: 12px 0; border-bottom: 1px solid var(--border-dark); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 0.92rem; }
+.client-list li span { font-size: 0.78rem; color: var(--ink-light-muted); text-align: right; }
+.villas-callout { margin-top: 28px; padding: 24px; background: var(--obsidian-2); border: 1px solid var(--gold-dim); border-radius: var(--radius-md); text-align: center; }
+.villas-callout strong { display: block; font-family: var(--serif); font-size: 3.1rem; font-weight: 400; color: var(--gold); line-height: 1; }
+.villas-callout span { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-light-muted); }
+
+
+/* BOOKING HUB */
+.booking-section { background: var(--alabaster); color: var(--ink-dark); }
+.booking-shell { display: grid; grid-template-columns: 0.88fr 1.12fr; gap: clamp(32px, 4.5vw, 56px); align-items: start; }
+.booking-info h2 { font-size: clamp(2.3rem, 4vw, 3.5rem); margin-bottom: 16px; }
+.booking-info > p { color: var(--ink-dark-muted); font-size: 0.96rem; margin-bottom: 28px; }
+.direct-cards { display: grid; gap: 14px; margin-bottom: 28px; }
+.direct-card {
+  background: var(--alabaster-2);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.direct-card:hover { border-color: var(--gold); transform: translateX(4px); }
+.direct-card small { display: block; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: #9b7a42; margin-bottom: 2px; }
+.direct-card strong { font-size: 1rem; color: var(--ink-dark); font-weight: 600; }
+.direct-card span.sub { display: block; font-size: 0.82rem; color: var(--ink-dark-muted); }
+
+
+.booking-card {
+  background: var(--obsidian);
+  color: var(--ink-light);
+  border-radius: var(--radius-lg);
+  padding: clamp(26px, 3.8vw, 42px);
+  box-shadow: 0 30px 70px rgba(18, 22, 20, 0.22);
+  border: 1px solid rgba(199, 166, 107, 0.34);
+}
+
+
+.mode-switcher {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-md);
+  padding: 5px;
+  gap: 5px;
+  margin-bottom: 26px;
+}
+
+
+.mode-btn {
+  background: transparent;
+  border: none;
+  color: var(--ink-light-muted);
+  padding: 12px 10px;
+  border-radius: 7px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.mode-btn.active { background: var(--gold); color: var(--obsidian); font-weight: 600; }
+
+
+.form-section-label { display: block; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 10px; }
+.chip-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.chip-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(244, 239, 230, 0.16);
+  color: var(--ink-light);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.chip-btn:hover { border-color: var(--gold); }
+.chip-btn.selected { background: rgba(199, 166, 107, 0.2); border-color: var(--gold); color: var(--gold-light); }
+
+
+.form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.field label { font-size: 0.76rem; color: var(--ink-light-muted); }
+.field input, .field textarea, .field select {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(244, 239, 230, 0.18);
+  border-radius: var(--radius-sm);
+  padding: 13px 14px;
+  color: var(--ink-light);
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--gold); background: rgba(255, 255, 255, 0.08); }
+.field textarea { resize: vertical; min-height: 74px; }
+.form-submit-row { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.form-note { font-size: 0.76rem; color: var(--ink-light-muted); text-align: center; }
+
+
+.confirmation-panel { display: none; text-align: left; animation: fadeSlide 0.45s var(--ease-out); }
+.confirmation-panel.active { display: block; }
+.confirm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(199, 166, 107, 0.18);
+  color: var(--gold-light);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.confirmation-panel h3 { font-family: var(--serif); font-size: 2.1rem; font-weight: 400; margin-bottom: 10px; }
+.confirm-summary {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin: 18px 0 22px;
+  display: grid;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+.confirm-summary div { display: flex; justify-content: space-between; gap: 16px; }
+.confirm-summary span { color: var(--ink-light-muted); }
+.confirm-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+
+/* DOCK & DRAWER */
+.floating-dock { position: fixed; right: 24px; bottom: 24px; z-index: 950; display: flex; align-items: center; gap: 10px; }
+.dock-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.36);
+  transition: transform 0.25s var(--ease-out);
+}
+.dock-btn:hover { transform: translateY(-3px); }
+.dock-whatsapp { background: #1f8a4c; color: #fff; }
+.dock-connect { background: var(--gold); color: var(--obsidian); }
+
+
+.drawer-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(10, 12, 11, 0.72);
+  backdrop-filter: blur(6px);
+  z-index: 1100;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+
+
+.quick-drawer {
+  position: fixed; top: 0; right: 0; bottom: 0;
+  width: min(460px, 100%);
+  background: var(--obsidian);
+  border-left: 1px solid rgba(199, 166, 107, 0.35);
+  z-index: 1110;
+  padding: 32px 28px;
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform 0.4s var(--ease-out);
+}
+.quick-drawer.open { transform: translateX(0); }
+.drawer-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 22px; }
+.drawer-close { background: rgba(255, 255, 255, 0.06); border: 1px solid var(--border-dark); color: var(--ink-light); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
+
+
+/* MODAL */
+.modal-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(10, 12, 11, 0.8);
+  backdrop-filter: blur(8px);
+  z-index: 1150;
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.modal-backdrop.open { opacity: 1; pointer-events: auto; }
+.project-modal {
+  background: var(--obsidian-2);
+  border: 1px solid rgba(199, 166, 107, 0.35);
+  border-radius: var(--radius-lg);
+  max-width: 780px; width: 100%;
+  overflow: hidden;
+  transform: translateY(20px) scale(0.98);
+  transition: transform 0.35s var(--ease-out);
+}
+.modal-backdrop.open .project-modal { transform: translateY(0) scale(1); }
+.modal-img { aspect-ratio: 16 / 8; width: 100%; object-fit: cover; }
+.modal-body { padding: 28px 32px 32px; }
+
+
+/* FOOTER */
+.footer { background: #0d100e; border-top: 1px solid rgba(199, 166, 107, 0.2); padding: 64px 0 36px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px; margin-bottom: 42px; }
+.footer h4 { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+.footer p { font-size: 0.88rem; color: var(--ink-light-muted); margin-bottom: 6px; }
+.footer-bottom { border-top: 1px solid var(--border-dark); padding-top: 22px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; font-size: 0.78rem; color: var(--ink-light-muted); }
+
+
+/* SCROLL ANIMATIONS */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.85s var(--ease-out), transform 0.85s var(--ease-out);
+  will-change: opacity, transform;
+}
+[data-reveal="image"] { opacity: 0; transform: scale(0.96) translateY(24px); }
+[data-reveal="line"] { opacity: 0; transform: scaleX(0); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
+[data-reveal].in-view { opacity: 1; transform: none; }
+
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.toast {
+  position: fixed; bottom: 86px; right: 24px;
+  background: var(--obsidian-2);
+  border: 1px solid var(--gold);
+  color: var(--ink-light);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  font-size: 0.84rem;
+  z-index: 1300;
+  opacity: 0; transform: translateY(14px); pointer-events: none;
+  transition: all 0.3s var(--ease-out);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+
+
+@media (max-width: 1024px) {
+  .quick-strip { grid-template-columns: 1fr 1fr; }
+  .quick-strip-label { grid-column: 1 / -1; border-right: none; border-bottom: 1px solid var(--border-dark); padding-bottom: 10px; }
+  .about-grid, .factory-hero-grid, .visit-experience, .booking-shell { grid-template-columns: 1fr; }
+  .pillars-grid, .portfolio-grid, .clients-grid { grid-template-columns: repeat(2, 1fr); }
+  .equipment-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+
+@media (max-width: 760px) {
+  .nav-links, .nav-phone { display: none; }
+  .mobile-menu-btn { display: inline-flex; }
+  .hero-frame { inset: 10px; }
+  .quick-strip { grid-template-columns: 1fr; }
+  .about-paragraphs, .metrics-bar, .pillars-grid, .portfolio-grid, .clients-grid, .visit-steps, .form-grid-2, .collab-banner, .footer-grid { grid-template-columns: 1fr; }
+  .metric-cell:not(:last-child)::after { display: none; }
+  .metric-cell:not(:last-child) { border-bottom: 1px solid rgba(199, 166, 107, 0.25); }
+  .mode-switcher { grid-template-columns: 1fr; }
+  .floating-dock { left: 16px; right: 16px; bottom: 16px; justify-content: space-between; }
+  .dock-btn { flex: 1; justify-content: center; padding: 12px 14px; }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="MWood Home">
+        <svg viewBox="0 0 180 62" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MWood Modular Furniture's">
+          <path d="M56 26L68 6L80 23L92 6L104 26" stroke="#C7A66B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="12" y="46" fill="#F4EFE6" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="24" letter-spacing="3">WOOD</text>
+          <text x="148" y="34" fill="#C7A66B" font-family="Plus Jakarta Sans, sans-serif" font-size="9">®</text>
+          <text x="20" y="59" fill="#C7A66B" font-family="Plus Jakarta Sans, sans-serif" font-style="italic" font-size="9.5" letter-spacing="1.2">Modular Furniture's</text>
+        </svg>
+      </a>
+
+
+      <ul class="nav-links">
+        <li><a href="#why-mwood">Why MWood</a></li>
+        <li><a href="#factory">Ottapalam Factory</a></li>
+        <li><a href="#works">Selected Works</a></li>
+        <li><a href="#clients">Clients</a></li>
+      </ul>
+
+
+      <div class="nav-actions">
+        <a href="tel:+919778779153" class="nav-phone">+91 97787 79153</a>
+        <button class="btn btn-gold nav-cta" data-open-booking="meeting">Book Meeting</button>
+        <button class="mobile-menu-btn" data-open-drawer="meeting" aria-label="Quick Contact">Connect</button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg" id="heroParallax">
+      <img data-pexels="14025904" data-w="1800" alt="Luxury bespoke timber hospitality suite" />
+    </div>
+    <div class="hero-vignette"></div>
+    <div class="hero-frame"></div>
+
+
+    <div class="container hero-content">
+      <div class="eyebrow" data-reveal>Execution Partner for Architects &amp; Interior Studios</div>
+      <h1 class="display-title hero-title" data-reveal style="transition-delay: 80ms;">
+        Your Vision.<br/>Our Expertise.<br/><em>Delivered Your Way.</em>
+      </h1>
+      <p class="hero-lead" data-reveal style="transition-delay: 160ms;">
+        From concept detailing to flawless handover — MWood brings interior contracting, a 15,000 sq. ft. CNC furniture manufacturing facility in Ottapalam, and iStream ERP traceability under one accountable roof.
+      </p>
+      <div class="hero-ctas" data-reveal style="transition-delay: 240ms;">
+        <button class="btn btn-gold" data-open-booking="meeting">Book an Architect Meeting <span aria-hidden="true">→</span></button>
+        <button class="btn btn-outline-gold" data-open-booking="factory">Schedule Ottapalam Factory Visit</button>
+      </div>
+      <div class="hero-trust-pills" data-reveal style="transition-delay: 320ms;">
+        <span>Kochi Head Office</span>
+        <span>Ottapalam CNC Facility</span>
+        <span>600+ Kerala Villas &amp; 5-Star Hospitality</span>
+      </div>
+    </div>
+
+
+    <!-- 5-Second Ultra-Easy Architect Callback Bar -->
+    <div class="container quick-strip-wrap" data-reveal style="transition-delay: 380ms;">
+      <form class="quick-strip" id="heroQuickForm">
+        <div class="quick-strip-label">
+          <strong>Fast-Track Architect Connect</strong>
+          <span>Drop your number — our project lead calls back within 2 hours.</span>
+        </div>
+        <input type="text" class="quick-input" id="heroName" placeholder="Your Name / Studio" required />
+        <input type="tel" class="quick-input" id="heroPhone" placeholder="Phone or WhatsApp (+91)" required />
+        <select class="quick-input quick-select" id="heroIntent" aria-label="Preferred interaction">
+          <option value="Architect Meeting">Architect Meeting</option>
+          <option value="Ottapalam Factory Visit">Ottapalam Factory Visit</option>
+          <option value="Share BOQ / Project Brief">Share BOQ / Brief</option>
+        </select>
+        <button type="submit" class="btn btn-gold">Request Call</button>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- ABOUT & METRICS -->
+  <section class="section-light section-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-copy" data-reveal>
+          <div class="eyebrow">About MWood</div>
+          <h2 class="display-title">Over a decade of <em>building spaces</em> that endure.</h2>
+          <div class="gold-rule" data-reveal="line"></div>
+          <div class="about-paragraphs">
+            <p>With over a decade of experience in Interior Design, Contracting and Furniture Manufacturing, MWood has established itself as a trusted execution partner for distinguished clients and leading architects across India.</p>
+            <p>Headquartered in Kochi, with a modern manufacturing facility in Ottapalam, we combine design expertise, advanced CNC production and skilled craftsmanship to keep your design intent intact from drawing board to site.</p>
+          </div>
+        </div>
+
+
+        <div class="about-media" data-reveal="image">
+          <img data-pexels="6568679" data-w="1400" alt="Architects reviewing wood samples and interior plans" loading="lazy" />
+          <div class="about-badge">
+            <strong>Kochi Studio &amp; Ottapalam Plant</strong><br/>
+            Single-point accountability from sketch to handover
+          </div>
+        </div>
+      </div>
+
+
+      <div class="metrics-bar" id="metricsBar">
+        <div class="metric-cell" data-reveal>
+          <div class="metric-value" data-count="10" data-suffix="+">10+</div>
+          <div class="metric-label">Years of Craft</div>
+        </div>
+        <div class="metric-cell" data-reveal style="transition-delay: 80ms;">
+          <div class="metric-value" data-count="5" data-suffix="">5</div>
+          <div class="metric-label">Sectors Served</div>
+        </div>
+        <div class="metric-cell" data-reveal style="transition-delay: 160ms;">
+          <div class="metric-value" data-count="15000" data-suffix="">15,000</div>
+          <div class="metric-label">Sq. Ft. Facility</div>
+        </div>
+        <div class="metric-cell" data-reveal style="transition-delay: 240ms;">
+          <div class="metric-value" data-count="600" data-suffix="+">600+</div>
+          <div class="metric-label">Villas, Kerala</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- WHY ARCHITECTS CHOOSE MWOOD -->
+  <section class="section-dark section-pad" id="why-mwood">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="eyebrow">Why Architects Choose MWood</div>
+          <h2 class="display-title">Design intent, <em>delivered intact.</em></h2>
+        </div>
+        <p>By bringing advanced technology and traditional woodworking craftsmanship together under one roof, we protect every millimetre of your detailing — without vendor handoff friction.</p>
+      </div>
+
+
+      <div class="pillars-grid">
+        <article class="pillar-card" data-reveal>
+          <div class="pillar-num">01</div>
+          <h3>One accountable partner</h3>
+          <p>Interior contracting, furniture manufacturing and retail under one integrated roof — greater control over quality, cost, production timelines and delivery.</p>
+        </article>
+        <article class="pillar-card" data-reveal style="transition-delay: 70ms;">
+          <div class="pillar-num">02</div>
+          <h3>Advanced production</h3>
+          <p>Modern machinery and automated systems — CNC routing, edge banding, hot and membrane pressing — for repeatable precision and architectural-grade finish quality.</p>
+        </article>
+        <article class="pillar-card" data-reveal style="transition-delay: 140ms;">
+          <div class="pillar-num">03</div>
+          <h3>Traceable by design</h3>
+          <p>Our proprietary "iStream" ERP coordinates design, production, quality control, inventory and site execution for efficiency and full project traceability.</p>
+        </article>
+        <article class="pillar-card" data-reveal style="transition-delay: 60ms;">
+          <div class="pillar-num">04</div>
+          <h3>Tradition &amp; innovation</h3>
+          <p>Time-tested Kerala woodworking craftsmanship combined with contemporary manufacturing techniques for bespoke joinery that lasts decades.</p>
+        </article>
+        <article class="pillar-card" data-reveal style="transition-delay: 130ms;">
+          <div class="pillar-num">05</div>
+          <h3>An experienced team</h3>
+          <p>Dedicated designers, master craftsmen, CNC technicians and project managers committed to every architectural brief with precision and accountability.</p>
+        </article>
+        <article class="pillar-card" data-reveal style="transition-delay: 200ms;">
+          <div class="pillar-num">06</div>
+          <h3>Built for scale &amp; sensitivity</h3>
+          <p>From a 198-room Bengaluru hotel to live renovations of 5-star spas and restaurants with minimal disruption to ongoing operations.</p>
+        </article>
+      </div>
+
+
+      <div class="collab-banner" data-reveal>
+        <div>
+          <h3>Have a hospitality, villa, or commercial brief on your desk?</h3>
+          <p>Meet our technical &amp; production leads in Kochi, at your studio, or over a 20-minute video walkthrough to review joinery details and timelines.</p>
+        </div>
+        <button class="btn btn-gold" data-open-booking="meeting">Book Architect Meeting →</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- OTTAPALAM FACTORY -->
+  <section class="section-dark section-pad" id="factory" style="background: #161b18; border-top: 1px solid var(--border-dark);">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="eyebrow">Our Production · Ottapalam, Palakkad</div>
+          <h2 class="display-title">Integrated <em>manufacturing &amp;</em> technology.</h2>
+        </div>
+        <p>Spread across 100 cents of land with approximately 15,000 sq. ft. of built-up area, our in-house plant pairs high-precision machinery with master carpenters.</p>
+      </div>
+
+
+      <div class="factory-hero-grid">
+        <div class="factory-main-img" data-reveal="image">
+          <img data-pexels="10316634" data-w="1600" alt="Modern woodworking production floor with panel saw and lumber" loading="lazy" />
+          <div class="img-caption">
+            <span>Ottapalam Production Floor · 15,000 Sq. Ft.</span>
+            <span style="color: var(--gold);">100 Cents Campus</span>
+          </div>
+        </div>
+        <div class="factory-side-stack">
+          <div class="factory-sub-img" data-reveal="image" style="transition-delay: 100ms;">
+            <img data-pexels="6790941" data-w="1200" alt="Skilled furniture craftsman working in modern workshop" loading="lazy" />
+            <div class="img-caption">
+              <span>Bespoke Joinery &amp; Finishing</span>
+              <span style="color: var(--gold);">iStream QC</span>
+            </div>
+          </div>
+          <div class="factory-sub-img" data-reveal="image" style="transition-delay: 180ms;">
+            <img data-pexels="15016524" data-w="1200" alt="Furniture assembly and quality control line" loading="lazy" />
+            <div class="img-caption">
+              <span>Pre-Dispatch Mock-Up &amp; Assembly</span>
+              <span style="color: var(--gold);">Zero-Surprise Site Fit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="eyebrow" data-reveal style="margin-bottom: 16px;">Key Manufacturing Equipment</div>
+      <div class="equipment-grid">
+        <div class="equipment-item" data-reveal><span class="diamond">◆</span><span>Automatic Through-Feed Edge Banding</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 40ms;"><span class="diamond">◆</span><span>CNC Router</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 80ms;"><span class="diamond">◆</span><span>Hydraulic Hot Press</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 120ms;"><span class="diamond">◆</span><span>Sliding Panel Saw</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 40ms;"><span class="diamond">◆</span><span>Multi-Boring Machine</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 80ms;"><span class="diamond">◆</span><span>Post-Forming Machine</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 120ms;"><span class="diamond">◆</span><span>Vacuum Membrane Press</span></div>
+        <div class="equipment-item" data-reveal style="transition-delay: 160ms;"><span class="diamond">◆</span><span>Specialised Woodworking &amp; Finishing</span></div>
+      </div>
+
+
+      <div class="visit-experience" data-reveal>
+        <div>
+          <div class="eyebrow">Walk the Floor Before You Specify</div>
+          <h3 class="display-title" style="font-size: clamp(1.9rem, 3vw, 2.7rem); margin-bottom: 10px;">Experience our Ottapalam facility <em>first-hand.</em></h3>
+          <p style="color: var(--ink-light-muted); font-size: 0.92rem;">We welcome principal architects, studio teams, and project owners for guided plant walkthroughs so you can verify tolerances, finishes, and capacity in person.</p>
+          <div class="visit-steps">
+            <div class="visit-step">
+              <strong>Live CNC &amp; Pressing Demo</strong>
+              <span>Inspect edge-banding precision, CNC routing, and hot-press bonding.</span>
+            </div>
+            <div class="visit-step">
+              <strong>Material &amp; Finish Library</strong>
+              <span>Compare veneers, laminates, PU polishes, and fire-rated door cores.</span>
+            </div>
+            <div class="visit-step">
+              <strong>iStream ERP Walkthrough</strong>
+              <span>See how every component is barcoded and tracked from cut to site.</span>
+            </div>
+            <div class="visit-step">
+              <strong>Mock-Up &amp; Detail Review</strong>
+              <span>Bring your drawings for immediate feasibility &amp; cost engineering feedback.</span>
+            </div>
+          </div>
+        </div>
+        <div class="visit-cta-box">
+          <h4>Book Your Guided Plant Tour</h4>
+          <p>Ottapalam, Palakkad · Monday to Saturday, 9:30 AM – 6:00 PM. Pick your preferred day in 20 seconds.</p>
+          <button class="btn btn-gold" style="width: 100%; margin-bottom: 10px;" data-open-booking="factory">Schedule Factory Visit →</button>
+          <button class="btn btn-outline-gold" style="width: 100%;" data-open-drawer="factory">Quick Slot Check</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SELECTED WORKS -->
+  <section class="section-light section-pad" id="works">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="eyebrow">Selected Works · Hospitality &amp; Bespoke Fit-Outs</div>
+          <h2 class="display-title">Craft proven across <em>landmark spaces.</em></h2>
+        </div>
+        <p>Click any project to inspect the delivered scope or start a conversation about a similar brief.</p>
+      </div>
+
+
+      <div class="filter-tabs" data-reveal>
+        <button class="filter-tab active" data-filter="all">All Projects (8)</button>
+        <button class="filter-tab" data-filter="fitout">Complete Interior &amp; Fit-Out</button>
+        <button class="filter-tab" data-filter="doors">Fire-Rated &amp; Door Works</button>
+        <button class="filter-tab" data-filter="renovation">Live Renovation</button>
+      </div>
+
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- DISTINGUISHED CLIENTS -->
+  <section class="section-dark section-pad" id="clients">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="eyebrow">Our Portfolio</div>
+          <h2 class="display-title">Trusted by <em>distinguished</em> clients.</h2>
+        </div>
+        <p>Hospitality leaders, premier developers, commercial flagships, and 600+ private villas across Kerala and South India.</p>
+      </div>
+
+
+      <div class="clients-grid">
+        <div class="client-col" data-reveal>
+          <h3>Hospitality</h3>
+          <ul class="client-list">
+            <li><strong>Lemon Tree Premier</strong><span>Thiruvananthapuram</span></li>
+            <li><strong>KGA Crowne Plaza</strong><span>Kochi</span></li>
+            <li><strong>Lulu Marriott</strong><span>Kochi</span></li>
+            <li><strong>Lulu Hyatt</strong><span>Thrissur</span></li>
+            <li><strong>Jagadeesh Hotel</strong><span>Bengaluru (198 Rooms)</span></li>
+            <li><strong>Green Casa</strong><span>Munnar</span></li>
+            <li><strong>The World Backwaters</strong><span>Alleppey</span></li>
+            <li><strong>Sahya Regency</strong><span>Vaniyamkulam</span></li>
+          </ul>
+        </div>
+
+
+        <div class="client-col" data-reveal style="transition-delay: 90ms;">
+          <h3>Residential &amp; Developers</h3>
+          <ul class="client-list">
+            <li><strong>Shobha City</strong><span>Thrissur · 60+ Flats</span></li>
+            <li><strong>El-Roi Apartments, Sunny Diamonds</strong><span>Thrissur</span></li>
+            <li><strong>Kalyan Villa</strong><span>Thrissur</span></li>
+            <li><strong>Skyline Builders</strong><span>Thrissur</span></li>
+            <li><strong>Trinity Builders</strong><span>Kochi</span></li>
+            <li><strong>Caletal Realty Pvt. Ltd.</strong><span>Kerala</span></li>
+            <li><strong>Gold Tower, Joyalukkas</strong><span>Ernakulam</span></li>
+          </ul>
+        </div>
+
+
+        <div class="client-col" data-reveal style="transition-delay: 180ms;">
+          <h3>Commercial, Institutional &amp; Wellness</h3>
+          <ul class="client-list">
+            <li><strong>Kalyan Silk</strong><span>Thrissur</span></li>
+            <li><strong>PK Das Group of Institutions</strong><span>Palakkad</span></li>
+            <li><strong>Whitemen Spa</strong><span>Guruvayur, Edappal &amp; Pattambi</span></li>
+          </ul>
+
+
+          <div class="villas-callout">
+            <strong>600+</strong>
+            <span>Villas Across Kerala</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- BOOKING HUB -->
+  <section class="booking-section section-pad" id="collaborate">
+    <div class="container">
+      <div class="booking-shell">
+        <div class="booking-info" data-reveal>
+          <div class="eyebrow">Let's Collaborate</div>
+          <h2 class="display-title">Your vision.<br/><em>Our craft.</em></h2>
+          <p>Whether you want to meet our Kochi project team this week, tour our 15,000 sq. ft. Ottapalam plant, or get a rapid feasibility check on a BOQ — enter your details in under 30 seconds and we'll confirm right away.</p>
+
+
+          <div class="direct-cards">
+            <a href="tel:+919778779153" class="direct-card">
+              <div>
+                <small>Direct Architect Desk</small>
+                <strong>+91 97787 79153</strong>
+                <span class="sub">Call or WhatsApp for immediate slot confirmation</span>
+              </div>
+              <span style="color: #9b7a42; font-size: 1.2rem;">→</span>
+            </a>
+            <div class="direct-card">
+              <div>
+                <small>Head Office</small>
+                <strong>Kochi, Kerala</strong>
+                <span class="sub">Project consultations, material reviews &amp; contracting</span>
+              </div>
+              <span style="color: #9b7a42; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;">HQ</span>
+            </div>
+            <div class="direct-card">
+              <div>
+                <small>Manufacturing Facility</small>
+                <strong>Ottapalam, Palakkad, Kerala</strong>
+                <span class="sub">15,000 sq. ft. CNC plant · Guided architect tours</span>
+              </div>
+              <span style="color: #9b7a42; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;">Plant</span>
+            </div>
+          </div>
+
+
+          <img data-pexels="6568689" data-w="1200" alt="Architect holding timber floor and veneer samples" style="border-radius: var(--radius-md); aspect-ratio: 16/9; object-fit: cover; box-shadow: 0 18px 40px rgba(24,28,26,0.12);" loading="lazy" />
+        </div>
+
+
+        <div class="booking-card" data-reveal style="transition-delay: 100ms;">
+          <div id="bookingFormWrapper">
+            <div class="mode-switcher" role="tablist" aria-label="Choose inquiry type">
+              <button type="button" class="mode-btn active" data-mode="meeting">Architect Meeting</button>
+              <button type="button" class="mode-btn" data-mode="factory">Factory Visit</button>
+              <button type="button" class="mode-btn" data-mode="boq">Share Brief / BOQ</button>
+            </div>
+
+
+            <form id="mainBookingForm">
+              <input type="hidden" id="bookingModeInput" value="Architect Meeting" />
+
+
+              <div id="modeContextBlock">
+                <span class="form-section-label" id="modeOptionLabel">Meeting Format</span>
+                <div class="chip-group" id="modeOptionChips"></div>
+              </div>
+
+
+              <span class="form-section-label">Preferred Day &amp; Window</span>
+              <div class="chip-group" id="dayChips" data-target-input="selectedDay">
+                <button type="button" class="chip-btn selected">Tomorrow</button>
+                <button type="button" class="chip-btn">This Week</button>
+                <button type="button" class="chip-btn">Next Week</button>
+                <button type="button" class="chip-btn">ASAP / Today</button>
+              </div>
+              <input type="hidden" id="selectedDay" value="Tomorrow" />
+
+
+              <span class="form-section-label">Project Sector (Optional)</span>
+              <div class="chip-group" id="sectorChips" data-target-input="selectedSector">
+                <button type="button" class="chip-btn selected">Hospitality</button>
+                <button type="button" class="chip-btn">Luxury Villas</button>
+                <button type="button" class="chip-btn">Commercial / Retail</button>
+                <button type="button" class="chip-btn">Renovation</button>
+                <button type="button" class="chip-btn">Multiple</button>
+              </div>
+              <input type="hidden" id="selectedSector" value="Hospitality" />
+
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="archName">Your Name *</label>
+                  <input type="text" id="archName" placeholder="Ar. Priya Menon" required />
+                </div>
+                <div class="field">
+                  <label for="archStudio">Architecture / Design Studio *</label>
+                  <input type="text" id="archStudio" placeholder="Studio / Firm Name" required />
+                </div>
+              </div>
+
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="archPhone">Phone / WhatsApp *</label>
+                  <input type="tel" id="archPhone" placeholder="+91 98XXX XXXXX" required />
+                </div>
+                <div class="field">
+                  <label for="archEmail">Email (Optional)</label>
+                  <input type="email" id="archEmail" placeholder="name@studio.com" />
+                </div>
+              </div>
+
+
+              <div class="field">
+                <label for="archNotes">Project City, Scale, or Specific Questions (Optional)</label>
+                <textarea id="archNotes" placeholder="e.g., 45-key boutique resort in Munnar, custom timber furniture + fire-rated doors, looking to review samples..."></textarea>
+              </div>
+
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-gold" id="mainSubmitBtn" style="width: 100%; padding: 16px;">Confirm Architect Meeting →</button>
+                <p class="form-note">Instant confirmation · Calendar invite (.ics) &amp; direct WhatsApp summary included.</p>
+              </div>
+            </form>
+          </div>
+
+
+          <div class="confirmation-panel" id="confirmationPanel">
+            <div class="confirm-badge">✓ Request Received · Ref <span id="confirmRef">MW-2026</span></div>
+            <h3 id="confirmHeadline">We're ready to meet you.</h3>
+            <p style="color: var(--ink-light-muted); font-size: 0.9rem;">Our Kochi architect-relations lead will reach out shortly to lock in your exact time. You can also tap below to ping us on WhatsApp or save a calendar reminder.</p>
+            <div class="confirm-summary" id="confirmSummary"></div>
+            <div class="confirm-actions">
+              <a href="#" id="confirmWhatsAppLink" target="_blank" rel="noopener" class="btn btn-gold" style="flex: 1;">Send on WhatsApp Now</a>
+              <button type="button" id="downloadIcsBtn" class="btn btn-outline-gold">Add to Calendar (.ics)</button>
+            </div>
+            <button type="button" id="resetBookingBtn" style="margin-top: 16px; background: none; border: none; color: var(--gold-light); font-size: 0.8rem; cursor: pointer; text-decoration: underline;">Book another meeting or factory visit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <svg viewBox="0 0 180 62" fill="none" xmlns="http://www.w3.org/2000/svg" style="height: 40px; margin-bottom: 14px;">
+            <path d="M56 26L68 6L80 23L92 6L104 26" stroke="#C7A66B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="12" y="46" fill="#F4EFE6" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="24" letter-spacing="3">WOOD</text>
+            <text x="148" y="34" fill="#C7A66B" font-family="Plus Jakarta Sans, sans-serif" font-size="9">®</text>
+            <text x="20" y="59" fill="#C7A66B" font-family="Plus Jakarta Sans, sans-serif" font-style="italic" font-size="9.5" letter-spacing="1.2">Modular Furniture's</text>
+          </svg>
+          <p style="max-width: 300px;">Interior contracting, bespoke furniture manufacturing, and turnkey execution for architects and distinguished spaces across India.</p>
+        </div>
+        <div>
+          <h4>Head Office</h4>
+          <p>Kochi, Kerala</p>
+          <p>Mon – Sat · 9:30 AM – 6:30 PM</p>
+        </div>
+        <div>
+          <h4>Manufacturing</h4>
+          <p>Ottapalam, Palakkad, Kerala</p>
+          <p>15,000 sq. ft. · 100 Cents Campus</p>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <p><a href="tel:+919778779153" style="color: var(--gold-light);">+91 97787 79153</a></p>
+          <p><a href="https://www.mwood.in" target="_blank" rel="noopener">www.mwood.in</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MWood Modular Furniture's. All rights reserved.</span>
+        <span>Your Vision. Our Expertise. Delivered Your Way.</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- FLOATING DOCK -->
+  <div class="floating-dock">
+    <a class="dock-btn dock-whatsapp" id="dockWhatsApp" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="dock-btn dock-connect" data-open-drawer="meeting">Quick Connect / Visit</button>
+  </div>
+
+
+  <!-- SLIDE-OVER QUICK CONTACT DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="quick-drawer" id="quickDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <div class="eyebrow" style="margin-bottom: 6px;">30-Second Architect Desk</div>
+        <h3 class="display-title" style="font-size: 2rem;">Meet MWood or <em>Visit Our Plant</em></h3>
+      </div>
+      <button class="drawer-close" id="drawerCloseBtn" aria-label="Close drawer">×</button>
+    </div>
+    <p style="font-size: 0.86rem; color: var(--ink-light-muted); margin-bottom: 22px;">Leave your contact and pick whether you'd like a quick architect meeting or an Ottapalam factory walkthrough.</p>
+
+
+    <form id="drawerForm">
+      <span class="form-section-label">I would like to</span>
+      <div class="chip-group" data-target-input="drawerType">
+        <button type="button" class="chip-btn selected" id="drawerChipMeeting">Book Architect Meeting</button>
+        <button type="button" class="chip-btn" id="drawerChipFactory">Visit Ottapalam Factory</button>
+      </div>
+      <input type="hidden" id="drawerType" value="Book Architect Meeting" />
+
+
+      <div class="field">
+        <label for="drawerName">Your Name *</label>
+        <input type="text" id="drawerName" placeholder="e.g., Ar. Rahul Nair" required />
+      </div>
+      <div class="field">
+        <label for="drawerStudio">Firm / Studio Name</label>
+        <input type="text" id="drawerStudio" placeholder="Optional" />
+      </div>
+      <div class="field">
+        <label for="drawerPhone">Phone / WhatsApp *</label>
+        <input type="tel" id="drawerPhone" placeholder="+91 98XXX XXXXX" required />
+      </div>
+      <div class="field">
+        <label for="drawerWhen">Preferred Timing</label>
+        <select id="drawerWhen" class="quick-select">
+          <option>ASAP / Today</option>
+          <option selected>Tomorrow</option>
+          <option>This Week</option>
+          <option>Next Week</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 8px;">Send &amp; Connect Instantly →</button>
+      <a href="tel:+919778779153" class="btn btn-outline-gold" style="width: 100%; margin-top: 10px;">Or Call +91 97787 79153</a>
+    </form>
+  </aside>
+
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-backdrop" id="projectModalBackdrop">
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <img class="modal-img" id="modalImg" src="" alt="" />
+      <div class="modal-body">
+        <div class="eyebrow" id="modalLocation" style="margin-bottom: 8px;"></div>
+        <h3 class="display-title" id="modalTitle" style="font-size: 2.3rem; margin-bottom: 6px;"></h3>
+        <p id="modalScope" style="font-family: var(--serif); font-style: italic; color: var(--gold-light); font-size: 1.15rem; margin-bottom: 14px;"></p>
+        <p id="modalDesc" style="color: var(--ink-light-muted); font-size: 0.94rem; margin-bottom: 24px;"></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <button class="btn btn-gold" id="modalDiscussBtn">Discuss a Similar Project →</button>
+          <button class="btn btn-outline-gold" id="modalCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="toast" id="toast"></div>
+  <script>
+const PHOTO_HOST = ['https://', 'images.pexels.com', '/photos/'].join('');
+const WA_HOST = ['https://', 'wa.me', '/919778779153?text='].join('');
+
+
+function pexelsUrl(id, w = 1200) {
+  return `${PHOTO_HOST}${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+}
+
+
+function hydrateStockPhotos() {
+  document.querySelectorAll('img[data-pexels]').forEach(img => {
+    const id = img.getAttribute('data-pexels');
+    const w = img.getAttribute('data-w') || '1400';
+    img.src = pexelsUrl(id, w);
+  });
+}
+
+
+const PROJECTS = [
+  {
+    title: "The World Backwaters",
+    location: "Alleppey, Kerala",
+    scope: "Complete Interior & Fit-Out",
+    category: "fitout",
+    tag: "Complete Fit-Out",
+    photoId: "16436913",
+    desc: "The complete interior and fit-out works for The World Backwaters, Alleppey — including the luxury honeymoon cottages. Warm timber, soft light and meticulous joinery shape a retreat that belongs to its landscape."
+  },
+  {
+    title: "Green Casa",
+    location: "Munnar, Kerala",
+    scope: "Complete Interior & Fit-Out",
+    category: "fitout",
+    tag: "Complete Fit-Out",
+    photoId: "14192347",
+    desc: "Complete interior and fit-out for the resort's guest cottages, restaurant and reception — integrated interior solutions with refined detailing and seamless execution, creating a cohesive hospitality environment."
+  },
+  {
+    title: "Lulu Marriott",
+    location: "Edappally, Kochi",
+    scope: "Renovation & Rework — Spa & Restaurant",
+    category: "renovation",
+    tag: "Live Renovation",
+    photoId: "19456977",
+    desc: "Renovation and rework across the Spa, Restaurant and Back-of-House areas — carried out with careful attention to quality, detailing and functionality, with minimal disruption to ongoing hotel operations."
+  },
+  {
+    title: "KGA Crowne Plaza",
+    location: "Kochi, Kerala",
+    scope: "Fire-Rated Doors & Hospitality Interiors",
+    category: "doors",
+    tag: "Fire-Rated Doors",
+    photoId: "13008559",
+    desc: "The complete fire-rated door package across the project, including key hospitality and operational areas — Back of House, Ballrooms and Front Office — seamlessly integrated with architectural standards."
+  },
+  {
+    title: "Jagadeesh Hotel",
+    location: "Airport Road, Bengaluru",
+    scope: "198-Room Hospitality Project",
+    category: "fitout",
+    tag: "Large-Scale Fit-Out",
+    photoId: "28347471",
+    desc: "Interior and associated works for a 198-room hotel — high-quality interior solutions with a strong focus on functionality, durability, precision and consistent workmanship across guest accommodation and service zones."
+  },
+  {
+    title: "Lemon Tree Premier",
+    location: "Thiruvananthapuram, Kerala",
+    scope: "Fire-Rated Doors & Guest Room Interiors",
+    category: "doors",
+    tag: "Fire-Rated Doors",
+    photoId: "12848438",
+    desc: "Complete fire-rated door package paired with selected guest room interiors and furniture — meeting stringent hospitality benchmarks for safety, functionality, precision and refined detailing."
+  },
+  {
+    title: "Lulu Hyatt",
+    location: "Thrissur, Kerala",
+    scope: "Door Works — Restaurant & BOH",
+    category: "doors",
+    tag: "Door Works",
+    photoId: "33948377",
+    desc: "Door works for the Restaurant and Back-of-House facilities, delivered with a focus on quality, durability, precision and functional performance within a premium hospitality environment."
+  },
+  {
+    title: "Sahya Regency",
+    location: "Vaniyamkulam, Palakkad",
+    scope: "Complete Interior & Fit-Out",
+    category: "fitout",
+    tag: "Complete Fit-Out",
+    photoId: "13871330",
+    desc: "Complete interior and fit-out works for the rooms, lobby, reception, restaurant and bar — a cohesive hospitality experience, crafted and manufactured in our own Ottapalam facility."
+  }
+];
+
+
+function buildWhatsAppURL(text) {
+  return WA_HOST + encodeURIComponent(text);
+}
+
+
+const dockWa = document.getElementById('dockWhatsApp');
+if (dockWa) {
+  dockWa.href = buildWhatsAppURL("Hello MWood team, I'm an architect interested in scheduling a meeting or Ottapalam factory visit.");
+}
+
+
+hydrateStockPhotos();
+
+
+const portfolioGrid = document.getElementById('portfolioGrid');
+
+
+function renderPortfolio(filter = 'all') {
+  const items = filter === 'all' ? PROJECTS : PROJECTS.filter(p => p.category === filter);
+  portfolioGrid.innerHTML = '';
+  items.forEach((p, idx) => {
+    const card = document.createElement('article');
+    card.className = 'project-card';
+    card.style.animation = `fadeSlide 0.45s var(--ease-out) ${idx * 45}ms both`;
+    card.innerHTML = `
+      <div class="project-thumb">
+        <img src="${pexelsUrl(p.photoId, 1200)}" alt="${p.title} — ${p.scope}" loading="lazy" />
+        <span class="project-tag">${p.tag}</span>
+      </div>
+      <div class="project-body">
+        <div class="project-loc">${p.location}</div>
+        <h3>${p.title}</h3>
+        <div class="project-scope">${p.scope}</div>
+        <p>${p.desc}</p>
+        <span class="project-link">Inspect Scope &amp; Discuss →</span>
+      </div>
+    `;
+    card.addEventListener('click', () => openProjectModal(p));
+    portfolioGrid.appendChild(card);
+  });
+}
+
+
+renderPortfolio('all');
+
+
+document.querySelectorAll('.filter-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderPortfolio(btn.dataset.filter);
+  });
+});
+
+
+// Scroll progress, navbar refinement & subtle hero parallax
+const scrollProgress = document.getElementById('scrollProgress');
+const navbar = document.getElementById('navbar');
+const heroParallax = document.getElementById('heroParallax');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+
+let ticking = false;
+function onScroll() {
+  if (!ticking) {
+    window.requestAnimationFrame(() => {
+      const scrollY = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollY / docHeight) * 100 : 0;
+      scrollProgress.style.width = pct + '%';
+
+
+      if (scrollY > 40) navbar.classList.add('scrolled');
+      else navbar.classList.remove('scrolled');
+
+
+      if (!prefersReducedMotion && scrollY < window.innerHeight * 1.2) {
+        heroParallax.style.transform = `translate3d(0, ${scrollY * 0.18}px, 0)`;
+      }
+      ticking = false;
+    });
+    ticking = true;
+  }
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+
+
+// IntersectionObserver scroll reveals
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in-view');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.14, rootMargin: '0px 0px -40px 0px' });
+
+
+document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
+
+
+// Animated metric counters
+let countersAnimated = false;
+const metricsBar = document.getElementById('metricsBar');
+const counterObserver = new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting && !countersAnimated) {
+    countersAnimated = true;
+    document.querySelectorAll('.metric-value[data-count]').forEach(el => {
+      const target = parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1200;
+      const start = performance.now();
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(eased * target);
+        el.textContent = current.toLocaleString('en-IN') + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target.toLocaleString('en-IN') + suffix;
+      }
+      requestAnimationFrame(step);
+    });
+    counterObserver.disconnect();
+  }
+}, { threshold: 0.35 });
+if (metricsBar) counterObserver.observe(metricsBar);
+
+
+// Booking mode configuration
+const MODE_CONFIG = {
+  meeting: {
+    label: 'Architect Meeting',
+    optionTitle: 'Meeting Format',
+    options: ['Kochi Head Office', 'At Your Studio', '20-Min Video Call'],
+    btnText: 'Confirm Architect Meeting →'
+  },
+  factory: {
+    label: 'Ottapalam Factory Visit',
+    optionTitle: 'Group Size & Focus',
+    options: ['Solo / Principal Architect', 'Studio Team (2–5)', 'With Project Client'],
+    btnText: 'Schedule Ottapalam Factory Visit →'
+  },
+  boq: {
+    label: 'Project Brief / BOQ Review',
+    optionTitle: 'Current Project Stage',
+    options: ['Concept / Detailing', 'BOQ Ready for Quote', 'Site Execution Soon'],
+    btnText: 'Request Rapid Feasibility & Callback →'
+  }
+};
+
+
+let selectedModeOption = MODE_CONFIG.meeting.options[0];
+let lastSubmission = null;
+
+
+function setBookingMode(modeKey) {
+  const cfg = MODE_CONFIG[modeKey] || MODE_CONFIG.meeting;
+  document.querySelectorAll('.mode-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.mode === modeKey);
+  });
+  document.getElementById('bookingModeInput').value = cfg.label;
+  document.getElementById('modeOptionLabel').textContent = cfg.optionTitle;
+  document.getElementById('mainSubmitBtn').textContent = cfg.btnText;
+  selectedModeOption = cfg.options[0];
+
+
+  const container = document.getElementById('modeOptionChips');
+  container.innerHTML = '';
+  cfg.options.forEach((opt, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'chip-btn' + (idx === 0 ? ' selected' : '');
+    btn.textContent = opt;
+    btn.addEventListener('click', () => {
+      container.querySelectorAll('.chip-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      selectedModeOption = opt;
+    });
+    container.appendChild(btn);
+  });
+}
+
+
+document.querySelectorAll('.mode-btn').forEach(btn => {
+  btn.addEventListener('click', () => setBookingMode(btn.dataset.mode));
+});
+
+
+document.querySelectorAll('.chip-group[data-target-input]').forEach(group => {
+  const targetId = group.getAttribute('data-target-input');
+  group.querySelectorAll('.chip-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      group.querySelectorAll('.chip-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById(targetId).value = btn.textContent.trim();
+    });
+  });
+});
+
+
+setBookingMode('meeting');
+
+
+function openBooking(modeKey) {
+  setBookingMode(modeKey);
+  resetBookingForm();
+  document.getElementById('collaborate').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => document.getElementById('archName').focus({ preventScroll: true }), 650);
+}
+
+
+document.querySelectorAll('[data-open-booking]').forEach(el => {
+  el.addEventListener('click', () => openBooking(el.getAttribute('data-open-booking')));
+});
+
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3800);
+}
+
+
+function showConfirmation(data) {
+  document.getElementById('bookingFormWrapper').style.display = 'none';
+  const panel = document.getElementById('confirmationPanel');
+  panel.classList.add('active');
+  document.getElementById('confirmRef').textContent = data.ref;
+  document.getElementById('confirmHeadline').textContent =
+    data.type.includes('Factory') ? 'Your Ottapalam factory visit is queued.' : 'Your architect meeting is queued.';
+
+
+  document.getElementById('confirmSummary').innerHTML = `
+    <div><span>Request Type</span><strong>${data.type}</strong></div>
+    <div><span>Preference</span><strong>${data.format}</strong></div>
+    <div><span>Timing</span><strong>${data.day}</strong></div>
+    <div><span>Architect / Studio</span><strong>${data.name}${data.studio && data.studio !== '—' ? ' · ' + data.studio : ''}</strong></div>
+    <div><span>Contact</span><strong>${data.phone}</strong></div>
+  `;
+
+
+  const waText = `Hello MWood Team (${data.ref}),\n\nI would like to schedule: ${data.type}\nPreference: ${data.format}\nTiming: ${data.day}\nSector: ${data.sector}\nName: ${data.name}\nStudio: ${data.studio}\nPhone: ${data.phone}${data.notes ? '\nNotes: ' + data.notes : ''}`;
+  document.getElementById('confirmWhatsAppLink').href = buildWhatsAppURL(waText);
+}
+
+
+function resetBookingForm() {
+  document.getElementById('bookingFormWrapper').style.display = 'block';
+  document.getElementById('confirmationPanel').classList.remove('active');
+}
+
+
+document.getElementById('resetBookingBtn').addEventListener('click', resetBookingForm);
+
+
+document.getElementById('heroQuickForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('heroName').value.trim();
+  const phone = document.getElementById('heroPhone').value.trim();
+  const intent = document.getElementById('heroIntent').value;
+
+
+  document.getElementById('archName').value = name;
+  document.getElementById('archStudio').value = 'Architect Inquiry';
+  document.getElementById('archPhone').value = phone;
+  setBookingMode(intent.includes('Factory') ? 'factory' : intent.includes('BOQ') ? 'boq' : 'meeting');
+
+
+  const ref = 'MW-' + Math.floor(1000 + Math.random() * 9000);
+  lastSubmission = {
+    ref,
+    type: intent,
+    format: selectedModeOption,
+    day: 'ASAP / Priority Callback',
+    sector: 'Architect Project',
+    name,
+    studio: '—',
+    phone,
+    notes: 'Submitted via Fast-Track Hero Bar'
+  };
+  showConfirmation(lastSubmission);
+  document.getElementById('collaborate').scrollIntoView({ behavior: 'smooth' });
+  showToast('Callback request logged — ready to confirm on WhatsApp.');
+  e.target.reset();
+});
+
+
+document.getElementById('mainBookingForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const ref = 'MW-' + Math.floor(1000 + Math.random() * 9000);
+  lastSubmission = {
+    ref,
+    type: document.getElementById('bookingModeInput').value,
+    format: selectedModeOption,
+    day: document.getElementById('selectedDay').value,
+    sector: document.getElementById('selectedSector').value,
+    name: document.getElementById('archName').value.trim(),
+    studio: document.getElementById('archStudio').value.trim(),
+    phone: document.getElementById('archPhone').value.trim(),
+    email: document.getElementById('archEmail').value.trim(),
+    notes: document.getElementById('archNotes').value.trim()
+  };
+  showConfirmation(lastSubmission);
+  showToast('Booking details prepared — tap WhatsApp for instant priority slot.');
+});
+
+
+document.getElementById('downloadIcsBtn').addEventListener('click', () => {
+  if (!lastSubmission) return;
+  const start = new Date();
+  start.setDate(start.getDate() + 1);
+  start.setHours(11, 0, 0, 0);
+  const end = new Date(start.getTime() + 60 * 60 * 1000);
+  const fmt = d => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+  const loc = lastSubmission.type.includes('Factory') ? 'MWood Manufacturing Facility, Ottapalam, Palakkad, Kerala' : 'MWood Head Office, Kochi, Kerala';
+  const ics = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//MWood//Architect Connect//EN',
+    'BEGIN:VEVENT',
+    `UID:${lastSubmission.ref}@mwood.in`,
+    `DTSTAMP:${fmt(new Date())}`,
+    `DTSTART:${fmt(start)}`,
+    `DTEND:${fmt(end)}`,
+    `SUMMARY:MWood — ${lastSubmission.type}`,
+    `LOCATION:${loc}`,
+    `DESCRIPTION:Ref ${lastSubmission.ref} | ${lastSubmission.format} | MWood Direct: +91 97787 79153`,
+    'END:VEVENT',
+    'END:VCALENDAR'
+  ].join('\r\n');
+
+
+  const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `MWood-${lastSubmission.ref}.ics`;
+  a.click();
+  URL.revokeObjectURL(url);
+});
+
+
+// Slide-over drawer
+function openDrawer(mode = 'meeting') {
+  document.getElementById('drawerBackdrop').classList.add('open');
+  document.getElementById('quickDrawer').classList.add('open');
+  document.getElementById('quickDrawer').setAttribute('aria-hidden', 'false');
+  const meetingBtn = document.getElementById('drawerChipMeeting');
+  const factoryBtn = document.getElementById('drawerChipFactory');
+  if (mode === 'factory') {
+    meetingBtn.classList.remove('selected');
+    factoryBtn.classList.add('selected');
+    document.getElementById('drawerType').value = factoryBtn.textContent.trim();
+  } else {
+    factoryBtn.classList.remove('selected');
+    meetingBtn.classList.add('selected');
+    document.getElementById('drawerType').value = meetingBtn.textContent.trim();
+  }
+}
+
+
+function closeDrawer() {
+  document.getElementById('drawerBackdrop').classList.remove('open');
+  document.getElementById('quickDrawer').classList.remove('open');
+  document.getElementById('quickDrawer').setAttribute('aria-hidden', 'true');
+}
+
+
+document.querySelectorAll('[data-open-drawer]').forEach(el => {
+  el.addEventListener('click', () => openDrawer(el.getAttribute('data-open-drawer')));
+});
+document.getElementById('drawerBackdrop').addEventListener('click', closeDrawer);
+document.getElementById('drawerCloseBtn').addEventListener('click', closeDrawer);
+
+
+document.getElementById('drawerForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const type = document.getElementById('drawerType').value;
+  const name = document.getElementById('drawerName').value.trim();
+  const studio = document.getElementById('drawerStudio').value.trim() || '—';
+  const phone = document.getElementById('drawerPhone').value.trim();
+  const when = document.getElementById('drawerWhen').value;
+
+
+  const ref = 'MW-' + Math.floor(1000 + Math.random() * 9000);
+  lastSubmission = {
+    ref,
+    type,
+    format: 'Quick Connect Drawer',
+    day: when,
+    sector: 'Architect Inquiry',
+    name,
+    studio,
+    phone,
+    notes: ''
+  };
+  closeDrawer();
+  showConfirmation(lastSubmission);
+  document.getElementById('collaborate').scrollIntoView({ behavior: 'smooth' });
+  showToast('Contact captured! Tap WhatsApp to confirm your slot.');
+  e.target.reset();
+});
+
+
+// Project detail modal
+function openProjectModal(p) {
+  document.getElementById('modalImg').src = pexelsUrl(p.photoId, 1200);
+  document.getElementById('modalImg').alt = p.title;
+  document.getElementById('modalLocation').textContent = p.location;
+  document.getElementById('modalTitle').textContent = p.title;
+  document.getElementById('modalScope').textContent = p.scope;
+  document.getElementById('modalDesc').textContent = p.desc;
+  document.getElementById('modalDiscussBtn').onclick = () => {
+    closeProjectModal();
+    document.getElementById('archNotes').value = `Interested in discussing a project similar to ${p.title} (${p.scope}).`;
+    openBooking('meeting');
+  };
+  document.getElementById('projectModalBackdrop').classList.add('open');
+}
+
+
+function closeProjectModal() {
+  document.getElementById('projectModalBackdrop').classList.remove('open');
+}
+
+
+document.getElementById('modalCloseBtn').addEventListener('click', closeProjectModal);
+document.getElementById('projectModalBackdrop').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) closeProjectModal();
+});
+
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closeDrawer();
+    closeProjectModal();
+  }
+});
+  </script>
+</body>
+</html>
